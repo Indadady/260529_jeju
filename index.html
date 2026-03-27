@@ -1,0 +1,848 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <!-- 🚨 Google Analytics (GA4) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-JLH9GD9SVR"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-JLH9GD9SVR');
+    </script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- 🌟 카카오톡/SNS 공유 시 보여질 썸네일 설정 (Open Graph) -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="2026 다정한 부부동반 제주 힐링 투어">
+    <meta property="og:description" content="사랑하는 아내, 든든한 남편과 함께 걷는 제주의 봄날. 편안하고 여유로운 2박 3일 추억 여행에 모십니다. (26.05.29~05.31)">
+    <!-- 썸네일: 부부가 함께 걷기 좋은 아름다운 숲길/동백꽃 연상 이미지 -->
+    <meta property="og:image" content="https://tse4.mm.bing.net/th/id/OIP.tn215IEJWEXu0KVnWBvoRAHaE8?w=474&h=474&c=7&p=0">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+
+    <title>2026 다정한 부부동반 제주 힐링 투어</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=Nanum+Myeongjo:wght@700&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"></script>
+    <style>
+        body { font-family: 'Noto Sans KR', sans-serif; background-color: #f8fafc; color: #1e293b; }
+        .font-serif { font-family: 'Nanum Myeongjo', serif; }
+        
+        /* Hero Background - 낭만적이고 따뜻한 제주의 봄/여름 느낌 */
+        .hero-bg-jeju { 
+            background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.5)), url('https://tse2.mm.bing.net/th/id/OIP.56CTITvyhKZPiDrBdzmCdwHaE8?w=474&h=474&c=7&p=0');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        } 
+        
+        /* Interactive Elements */
+        .nav-link { transition: all 0.3s; }
+        .nav-link:hover, .nav-link.active { color: #f43f5e; border-bottom-color: #f43f5e; } /* 부부동반에 맞춘 따뜻한 로즈 색상 포인트 */
+        
+        .tab-btn { transition: all 0.3s; }
+        .tab-btn.active { background-color: #e11d48; color: white; border-color: #e11d48; }
+        
+        /* Play Button Overlay */
+        .play-overlay { background: rgba(0, 0, 0, 0.4); transition: all 0.3s; }
+        .group:hover .play-overlay { background: rgba(0, 0, 0, 0.2); }
+        .play-icon { transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275); }
+        .group:hover .play-icon { transform: scale(1.2); }
+
+        /* Timeline Styling */
+        .timeline-item::before { 
+            content: ''; position: absolute; left: -32px; top: 0; bottom: 0; width: 2px; background-color: #e2e8f0; 
+        }
+        .timeline-item:first-child::before { top: 20px; }
+        .timeline-item:last-child::before { bottom: auto; height: 20px; }
+
+        /* Notepad Style */
+        .notepad {
+            background-color: #fef9c3; background-image: linear-gradient(#e5e7eb 1px, transparent 1px);
+            background-size: 100% 2rem; line-height: 2rem; border-left: 4px solid #f43f5e;
+            box-shadow: 5px 5px 15px rgba(0,0,0,0.1);
+        }
+        .notepad:focus { outline: none; background-color: #fef08a; }
+        
+        /* System Message Block */
+        .system-powered {
+            background-color: #f8f9fa; padding: 15px; text-align: center; font-size: 12px;
+            color: #6c757d; border-top: 1px solid #e9ecef; width: 100%;
+        }
+
+        /* 🖨️ A4 한장 표 양식 인쇄 전용 CSS (@media print) */
+        @media print {
+            @page { size: A4 portrait; margin: 15mm; }
+            body { background: #fff; color: #000; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+            
+            /* 웹 전용 모든 요소 숨김 */
+            header, main, footer, .system-powered { display: none !important; }
+            
+            /* 인쇄 전용 표식 요소 보이기 */
+            #print-section { display: block !important; }
+
+            /* 인쇄용 표 스타일링 */
+            .print-table { width: 100%; border-collapse: collapse; margin-top: 15px; font-size: 10pt; }
+            .print-table th, .print-table td { border: 1px solid #000; padding: 8px; }
+            .print-table th { background-color: #f1f5f9 !important; font-weight: bold; text-align: center; }
+            .print-table td.center { text-align: center; }
+            .print-table td.bold { font-weight: bold; }
+            .print-table ul { margin: 0; padding-left: 15px; }
+            .print-table li { margin-bottom: 3px; }
+        }
+    </style>
+</head>
+<body class="antialiased bg-slate-50">
+
+    <!-- Header -->
+    <header class="bg-white/95 backdrop-blur-md shadow-sm sticky top-0 z-50">
+        <nav class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <!-- Logo & D-Day -->
+                <div class="flex-shrink-0 flex items-center gap-3">
+                    <a href="http://tourmaker.kr" target="_blank">
+                        <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgHfgIX70O5k6Anuo0UgALIdaG9jSga9auHu3uyz0uEirylGPAJnjN_qQbvEGMUvPqUQf_g9FMNUHRxlDcUBf4vZ3Mpy4TnA9WxbmzWYK11gt2zuy_Irl4wctNFjcjLyPo0GPXV792o_J7L9guRMuDfeC1gy7USwywjYbECZgzcsHybuGRRAXAnO1eNmP8/s320/logo.png" alt="Tourmaker Logo" class="h-8 w-auto">
+                    </a>
+                    <div id="d-day-badge" class="bg-rose-500 text-white text-xs font-bold px-3 py-1.5 rounded-full shadow-md animate-pulse">
+                        계산중...
+                    </div>
+                </div>
+                
+                <!-- Desktop Nav -->
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-4 text-sm font-medium">
+                        <a href="#home"        class="nav-link px-3 py-2 border-b-2 border-transparent active">홈</a>
+                        <a href="#welcome"     class="nav-link px-3 py-2 border-b-2 border-transparent">초대의 글</a>
+                        <a href="#highlight"   class="nav-link px-3 py-2 border-b-2 border-transparent">핵심 포인트</a>
+                        <a href="#hotel"       class="nav-link px-3 py-2 border-b-2 border-transparent text-rose-600 font-bold">숙소 안내</a>
+                        <a href="#timeline"    class="nav-link px-3 py-2 border-b-2 border-transparent">상세 일정</a>
+                        <a href="#pretravel"   class="nav-link px-3 py-2 border-b-2 border-transparent text-slate-800 font-bold">출발 안내</a>
+                        <a href="#mynote"      class="nav-link px-3 py-2 border-b-2 border-transparent text-amber-600 font-bold"><i class="fa-solid fa-pen-to-square"></i> 메모장</a>
+                    </div>
+                </div>
+
+                 <!-- Mobile Menu Button -->
+                 <div class="md:hidden">
+                    <a href="#timeline" class="text-slate-700 font-bold text-sm mr-3">일정표</a>
+                    <a href="#pretravel" class="text-rose-600 font-bold text-sm mr-3">출발안내</a>
+                </div>
+            </div>
+        </nav>
+        <!-- Mobile Secondary Nav -->
+        <div class="md:hidden overflow-x-auto whitespace-nowrap bg-slate-50 border-b border-slate-200">
+            <div class="flex px-4 py-2 space-x-4 text-xs font-medium text-slate-600">
+                <a href="#home" class="block">홈</a>
+                <a href="#highlight" class="block">포인트</a>
+                <a href="#hotel" class="block text-rose-600 font-bold">숙소</a>
+                <a href="#timeline" class="block">전체일정</a>
+                <a href="#mynote" class="block text-amber-600 font-bold">메모</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-bg-jeju text-white text-center flex items-center justify-center min-h-[85vh] relative">
+            <div class="container mx-auto px-4 z-10">
+                <p class="text-lg md:text-xl font-medium text-rose-300 mb-2 tracking-wider">우리들의 청춘, 그리고 다시 신혼여행</p>
+                <h1 class="text-4xl md:text-6xl font-black mb-6 leading-tight drop-shadow-xl font-serif">
+                    2026 다정한 부부동반<br>제주 힐링 투어
+                </h1>
+                
+                <div class="mt-6 max-w-2xl mx-auto bg-black/40 backdrop-blur-sm p-6 rounded-xl border border-white/20 shadow-2xl">
+                    <p class="text-lg md:text-xl text-slate-100 leading-relaxed font-medium">
+                        가장 든든한 내 편, 배우자와 함께 걷는 제주의 봄길.<br>
+                        <span class="text-yellow-300 font-bold">향수어린 추억</span>과 <span class="text-yellow-300 font-bold">여유로운 힐링</span>으로<br>
+                        8분만의 오붓하고 특별한 여행을 준비했습니다.
+                    </p>
+                </div>
+                
+                <div class="mt-8 flex flex-col sm:flex-row justify-center gap-4 text-lg font-bold">
+                    <div class="bg-white/15 backdrop-blur-md border border-white/30 p-4 rounded-lg shadow-lg">
+                        🗓️ 2026.05.29(금) ~ 05.31(일) / 2박 3일
+                    </div>
+                    <div class="bg-rose-600/80 backdrop-blur-md border border-rose-400/50 p-4 rounded-lg shadow-lg text-white">
+                        ✈️ <b>왕복:</b> 청주공항
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Welcome Message -->
+        <section id="welcome" class="py-16 bg-white">
+            <div class="container mx-auto px-4 text-center">
+                <div class="max-w-3xl mx-auto">
+                    <span class="text-rose-500 font-bold tracking-wider text-sm uppercase">Invitation</span>
+                    <h2 class="text-3xl font-bold mt-2 mb-6">다정한 여덟 분을 진심으로 환영합니다.</h2>
+                    <p class="text-slate-600 leading-8 text-lg md:text-xl font-medium break-keep">
+                        바쁘게 달려온 시간들을 잠시 내려놓고, 부부동반으로 떠나는 이번 제주 여행이 서로에게 주는 특별한 선물이 되기를 바랍니다.<br><br>
+                        이번 일정은 6070 시절의 아련한 추억을 되새길 수 있는 <b>선녀와 나무꾼</b>, 아내분들이 특히 좋아하실 <b>카멜리아 힐과 동화마을 정원</b>, 그리고 걷기 편안한 <b>기차 여행과 유람선</b> 등 무리 없이 즐길 수 있는 코스로 엄선했습니다. 맛깔스러운 제주의 향토 특식과 함께 부부의 정을 더욱 돈독히 다지는 시간이 되시길 기원합니다.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Highlights Section -->
+        <section id="highlight" class="py-20 bg-slate-50">
+            <div class="container mx-auto px-4">
+                <div class="text-center mb-16">
+                    <span class="text-rose-600 font-bold bg-rose-100 px-3 py-1 rounded-full text-sm mb-3 inline-block">Key Points</span>
+                    <h2 class="text-3xl md:text-4xl font-bold text-slate-800">이번 부부여행의 3대 매력</h2>
+                    <p class="text-slate-500 mt-3 text-lg">아내의 환한 미소, 남편의 든든한 어깨를 위한 완벽한 코스</p>
+                </div>
+                
+                <div class="grid md:grid-cols-3 gap-8 max-w-7xl mx-auto">
+                    <!-- Point 1: Nostalgia & Romance -->
+                    <div class="bg-white rounded-2xl overflow-hidden shadow-lg border border-slate-100 group hover:-translate-y-2 transition-transform duration-300">
+                        <div class="h-48 bg-slate-200 relative overflow-hidden">
+                            <img src="https://tse1.mm.bing.net/th/id/OIP.x2g66u2UNhUD-EgHfdV5nAHaFj?w=474&h=474&c=7&p=0" alt="선녀와 나무꾼" class="w-full h-full object-cover">
+                            <div class="absolute top-4 left-4 bg-amber-500 text-white text-xs font-bold px-3 py-1 rounded-full shadow-md">추억 여행</div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-3 text-slate-900">그때 그 시절, 추억과 낭만</h3>
+                            <p class="text-slate-600 text-[15px] mb-4 leading-relaxed">
+                                60~70년대 달동네와 옛 장터를 그대로 재현해 놓은 <b>'선녀와 나무꾼'</b>에서 젊은 시절의 향수를 느끼고, 꽃과 나무가 어우러진 <b>'송당동화마을'</b>에서 부부가 함께 로맨틱한 인생샷을 남겨보세요.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Point 2: Comfort (Eco Land/Cruise) -->
+                    <div class="bg-white rounded-2xl overflow-hidden shadow-lg border border-slate-100 group hover:-translate-y-2 transition-transform duration-300">
+                        <div class="h-48 bg-slate-200 relative overflow-hidden">
+                            <img src="https://api.cdn.visitjeju.net/photomng/imgpath/201804/30/b3fd176a-4a05-4d42-a20f-d3e1e22873ce.webp" alt="에코랜드" class="w-full h-full object-cover">
+                            <div class="absolute top-4 left-4 bg-green-600 text-white text-xs font-bold px-3 py-1 rounded-full shadow-md">편안한 힐링</div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-3 text-slate-900">다리 아프지 않은 편안한 관람</h3>
+                            <p class="text-slate-600 text-[15px] mb-4 leading-relaxed">
+                                걷는 부담을 최소화했습니다. 클래식한 <b>'에코랜드 궤도열차'</b>를 타고 원시림 곶자왈을 달리고, <b>'산방산 유람선'</b>에 앉아 제주의 푸른 바다와 기암절벽의 절경을 편안하게 감상하십니다.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Point 3: Culinary -->
+                    <div class="bg-white rounded-2xl overflow-hidden shadow-lg border border-slate-100 group hover:-translate-y-2 transition-transform duration-300">
+                        <div class="h-48 bg-slate-200 relative overflow-hidden">
+                            <img src="https://tse1.mm.bing.net/th/id/OIP.pcdr1OvynPDTZwKT6pby1gHaFj?w=474&h=474&c=7&p=0" alt="제주 갈치조림" class="w-full h-full object-cover">
+                            <div class="absolute top-4 left-4 bg-rose-500 text-white text-xs font-bold px-3 py-1 rounded-full shadow-md">맛과 휴식</div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-3 text-slate-900">제주의 참맛과 따뜻한 족욕</h3>
+                            <p class="text-slate-600 text-[15px] mb-4 leading-relaxed">
+                                기력 보충에 좋은 <b>토종닭 샤브샤브</b>부터 제주의 상징 <b>갈치조림과 흑돼지, 신선한 회정식</b>까지 풍성하게 대접합니다. 일정 마지막 날엔 <b>따뜻한 족욕</b>으로 여행의 피로를 사르르 녹여드립니다.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 제주 홍보 영상 (유튜브 큐레이션) -->
+                <div class="mt-16 max-w-4xl mx-auto bg-white rounded-2xl shadow-xl overflow-hidden border border-slate-100">
+                    <div class="relative aspect-video group cursor-pointer" onclick="playVideo(this, 'pNflw8gEAoU')">
+                        <img src="https://img.youtube.com/vi/pNflw8gEAoU/hqdefault.jpg" alt="제주 랜선여행" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 flex items-center justify-center play-overlay">
+                            <div class="text-center">
+                                <i class="fa-solid fa-play text-white text-6xl play-icon mb-4 block"></i>
+                                <span class="text-white font-bold text-xl tracking-wider drop-shadow-md">미리 떠나는 제주 감성 여행 (▶재생)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Hotel Section -->
+        <section id="hotel" class="py-20 bg-white border-t border-slate-100">
+            <div class="container mx-auto px-4">
+                <div class="max-w-6xl mx-auto flex flex-col md:flex-row gap-12 items-center">
+                    <div class="md:w-1/2">
+                        <div class="inline-block bg-indigo-100 text-indigo-800 px-3 py-1 rounded-full text-sm font-bold mb-4">Accommodation</div>
+                        <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-6">아시아 호텔 제주 <br><span class="text-lg text-slate-500 font-medium">Asia Hotel Jeju (4성급)</span></h2>
+                        
+                        <div class="bg-slate-50 p-6 rounded-xl border border-slate-200 mb-6">
+                            <h3 class="text-xl font-bold text-slate-800 mb-3 flex items-center">
+                                <i class="fa-solid fa-bed text-indigo-500 mr-2"></i> 부부만의 아늑한 휴식 공간
+                            </h3>
+                            <p class="text-slate-600 text-[15px] mb-5 leading-relaxed">
+                                제주시내 중심에 위치하여 일정을 마치고 이동하기에 매우 편리합니다. 깔끔하고 쾌적한 객실에서 부부가 오붓하게 담소를 나누며 피로를 푸실 수 있도록 준비했습니다. (※상황에 따라 동급 호텔로 변경될 수 있습니다.)
+                            </p>
+                            <ul class="text-[15px] text-slate-700 space-y-3 font-medium">
+                                <li class="flex items-center"><i class="fa-solid fa-check text-indigo-500 mr-3 text-lg"></i> 2인 1실 배정으로 오붓한 개인 시간</li>
+                                <li class="flex items-center"><i class="fa-solid fa-check text-indigo-500 mr-3 text-lg"></i> 매일 아침 입맛에 맞게 즐기는 호텔식 조식 뷔페</li>
+                                <li class="flex items-center"><i class="fa-solid fa-check text-indigo-500 mr-3 text-lg"></i> 쾌적하고 깔끔하게 관리되는 최신식 시설</li>
+                            </ul>
+                        </div>
+                        <div class="flex gap-3 flex-wrap">
+                            <div class="bg-indigo-50 px-4 py-2 rounded-lg text-indigo-800 text-sm font-bold">#4성급호텔</div>
+                            <div class="bg-indigo-50 px-4 py-2 rounded-lg text-indigo-800 text-sm font-bold">#제주시내</div>
+                            <div class="bg-indigo-50 px-4 py-2 rounded-lg text-indigo-800 text-sm font-bold">#조식맛집</div>
+                        </div>
+                    </div>
+                    <div class="md:w-1/2">
+                        <div class="grid grid-cols-1 gap-4">
+                            <div class="relative group">
+                                <img src="https://asia.jejukoreahotels.com/data/Imgs/1080x700w/16429/1642907/1642907737/img-asia-hotel-jeju-jeju-1.JPEG" alt="호텔 외관" class="w-full h-80 object-cover rounded-xl shadow-lg border border-slate-200">
+                                <div class="absolute bottom-3 right-3 bg-black/60 text-white text-sm px-3 py-1.5 rounded-md backdrop-blur-sm">아시아 호텔 전경</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Itinerary Section (웹용 탭 형식) -->
+        <section id="timeline" class="py-20 bg-slate-50">
+            <div class="container mx-auto px-4">
+                
+                <!-- 상단 타이틀 및 인쇄 버튼 영역 -->
+                <div class="max-w-4xl mx-auto flex flex-col md:flex-row items-center justify-between mb-8 px-2">
+                    <div class="hidden md:block w-1/3"></div>
+                    <h2 class="text-3xl font-bold text-center w-full md:w-1/3 mb-4 md:mb-0 text-slate-800">2박 3일 상세 일정표</h2>
+                    <div class="w-full md:w-1/3 flex justify-center md:justify-end">
+                        <button onclick="window.print()" class="print-btn bg-slate-800 text-white px-5 py-2.5 rounded-lg text-sm font-bold shadow-lg hover:bg-slate-700 transition-all flex items-center gap-2 border border-slate-700">
+                            <i class="fa-solid fa-print"></i> A4 일정표 인쇄
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Tab Navigation -->
+                <div class="max-w-4xl mx-auto flex mb-8 bg-white rounded-lg p-1.5 shadow-sm border border-slate-200">
+                    <button class="tab-btn active flex-1 py-3.5 rounded-md font-bold text-base md:text-lg" onclick="showTab('day1', this)">1일차 (5/29 금)</button>
+                    <button class="tab-btn flex-1 py-3.5 rounded-md font-bold text-base md:text-lg text-slate-500 hover:text-slate-700" onclick="showTab('day2', this)">2일차 (5/30 토)</button>
+                    <button class="tab-btn flex-1 py-3.5 rounded-md font-bold text-base md:text-lg text-slate-500 hover:text-slate-700" onclick="showTab('day3', this)">3일차 (5/31 일)</button>
+                </div>
+
+                <!-- Timeline Content -->
+                <div class="max-w-4xl mx-auto bg-white rounded-2xl shadow-xl p-6 md:p-10 min-h-[500px] border border-slate-100">
+                    
+                    <!-- DAY 1 -->
+                    <div id="day1" class="schedule-content">
+                        <h3 class="text-2xl font-bold text-slate-800 mb-8 flex items-center border-b pb-4">
+                            <span class="bg-rose-500 text-white text-sm px-3 py-1 rounded-full mr-3 shadow-sm">DAY 1</span>
+                            설레는 부부여행의 시작
+                        </h3>
+                        <div class="relative pl-8 space-y-8">
+                            <div class="timeline-item relative">
+                                <div class="absolute -left-[41px] bg-white border-4 border-slate-300 w-5 h-5 rounded-full"></div>
+                                <span class="text-slate-500 font-bold text-sm block mb-1">오전 미팅</span>
+                                <h4 class="text-xl font-bold text-slate-800">청주공항 도착 및 탑승 수속</h4>
+                            </div>
+                            <div class="timeline-item relative">
+                                <div class="absolute -left-[41px] bg-white border-4 border-sky-500 w-5 h-5 rounded-full shadow-sm"></div>
+                                <span class="text-sky-600 font-bold text-sm block mb-1">07:55 출발</span>
+                                <h4 class="text-xl font-bold text-slate-800">청주공항 출발 (티웨이항공)</h4>
+                                <p class="text-slate-600 mt-1">푸른 하늘을 날아 기분 좋게 제주로 향합니다.</p>
+                            </div>
+                            <div class="timeline-item relative">
+                                <div class="absolute -left-[41px] bg-white border-4 border-slate-300 w-5 h-5 rounded-full"></div>
+                                <span class="text-slate-500 font-bold text-sm block mb-1">09:05 도착</span>
+                                <h4 class="text-xl font-bold text-slate-800">제주공항 도착 및 전용차량 탑승</h4>
+                                <p class="text-slate-600 mt-1">기사님 미팅 후 8분만을 위한 편안한 차량으로 이동합니다.</p>
+                            </div>
+                            <div class="timeline-item relative">
+                                <div class="absolute -left-[41px] bg-white border-4 border-green-500 w-5 h-5 rounded-full"></div>
+                                <span class="text-green-600 font-bold text-sm block mb-1">오전 관광</span>
+                                <h4 class="text-xl font-bold text-slate-800">에코랜드 (곶자왈 관광 궤도열차)</h4>
+                                <p class="text-slate-600 mt-1">이국적인 기차를 타고 신비로운 숲길을 편안하게 누빕니다.</p>
+                            </div>
+                            <div class="timeline-item relative">
+                                <div class="absolute -left-[41px] bg-white border-4 border-orange-500 w-5 h-5 rounded-full"></div>
+                                <span class="text-orange-600 font-bold text-sm block mb-1">중식</span>
+                                <h4 class="text-xl font-bold text-slate-800">토종닭 샤브샤브 (2테이블)</h4>
+                                <p class="text-slate-600 mt-1">도착 후 첫 식사, 진한 육수의 보양식으로 여행의 기력을 채웁니다.</p>
+                            </div>
+                            <div class="timeline-item relative">
+                                <div class="absolute -left-[41px] bg-white border-4 border-pink-400 w-5 h-5 rounded-full"></div>
+                                <span class="text-pink-600 font-bold text-sm block mb-1">오후 관광</span>
+                                <h4 class="text-xl font-bold text-slate-800">송당동화마을</h4>
+                                <p class="text-slate-600 mt-1">아름다운 꽃과 나무가 어우러진 정원에서 부부의 예쁜 사진을 남겨보세요.</p>
+                            </div>
+                            <div class="timeline-item relative">
+                                <div class="absolute -left-[41px] bg-white border-4 border-indigo-400 w-5 h-5 rounded-full"></div>
+                                <span class="text-indigo-600 font-bold text-sm block mb-1">오후 관람</span>
+                                <h4 class="text-xl font-bold text-slate-800">스카이워터쇼</h4>
+                                <p class="text-slate-600 mt-1">손에 땀을 쥐게 하는 다이빙쇼와 화려한 공중곡예 관람.</p>
+                            </div>
+                            <div class="timeline-item relative">
+                                <div class="absolute -left-[41px] bg-white border-4 border-amber-500 w-5 h-5 rounded-full"></div>
+                                <span class="text-amber-600 font-bold text-sm block mb-1">오후 관광</span>
+                                <h4 class="text-xl font-bold text-slate-800">선녀와 나무꾼</h4>
+                                <p class="text-slate-600 mt-1">60~70년대를 재연해 놓은 추억의 거리에서 그 시절 이야기를 나누어 보세요.</p>
+                            </div>
+                            <div class="timeline-item relative">
+                                <div class="absolute -left-[41px] bg-white border-4 border-orange-500 w-5 h-5 rounded-full"></div>
+                                <span class="text-orange-600 font-bold text-sm block mb-1">석식</span>
+                                <h4 class="text-xl font-bold text-slate-800">푸짐한 회정식</h4>
+                                <p class="text-slate-600 mt-1">제주 바다의 싱싱함을 담은 회정식으로 첫날의 만찬을 즐깁니다.</p>
+                            </div>
+                            <div class="timeline-item relative">
+                                <div class="absolute -left-[41px] bg-slate-800 border-4 border-slate-800 w-5 h-5 rounded-full"></div>
+                                <span class="text-slate-600 font-bold text-sm block mb-1">숙박</span>
+                                <h4 class="text-xl font-bold text-slate-800">숙소 도착 및 체크인</h4>
+                                <p class="text-slate-600 mt-1">아시아 호텔(또는 동급)에서 편안한 밤을 보냅니다.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- DAY 2 -->
+                    <div id="day2" class="schedule-content hidden">
+                        <h3 class="text-2xl font-bold text-slate-800 mb-8 flex items-center border-b pb-4">
+                            <span class="bg-rose-500 text-white text-sm px-3 py-1 rounded-full mr-3 shadow-sm">DAY 2</span>
+                            제주의 비경과 풍성한 맛 (토요일)
+                        </h3>
+                        <div class="relative pl-8 space-y-8">
+                            <div class="timeline-item relative">
+                                <div class="absolute -left-[41px] bg-white border-4 border-slate-300 w-5 h-5 rounded-full"></div>
+                                <span class="text-slate-500 font-bold text-sm block mb-1">오전</span>
+                                <h4 class="text-xl font-bold text-slate-800">기상 및 조식 (호텔식)</h4>
+                                <p class="text-slate-600 mt-1">든든하게 아침 식사 후 여유롭게 일정을 시작합니다.</p>
+                            </div>
+                            <div class="timeline-item relative">
+                                <div class="absolute -left-[41px] bg-white border-4 border-rose-400 w-5 h-5 rounded-full"></div>
+                                <span class="text-rose-500 font-bold text-sm block mb-1">오전 관광</span>
+                                <h4 class="text-xl font-bold text-slate-800">카멜리아 힐</h4>
+                                <p class="text-slate-600 mt-1">동백꽃 테마 정원과 아름다운 온실 식물원을 거닐며 산책합니다.</p>
+                            </div>
+                            <div class="timeline-item relative">
+                                <div class="absolute -left-[41px] bg-white border-4 border-green-500 w-5 h-5 rounded-full"></div>
+                                <span class="text-green-600 font-bold text-sm block mb-1">오전/오후 (택 1)</span>
+                                <h4 class="text-xl font-bold text-slate-800">오설록 녹차밭 <span class="text-slate-400 font-normal text-lg">또는</span> 엉덩물계곡</h4>
+                                <p class="text-slate-600 mt-1">푸르른 녹차밭 풍경을 즐기거나 계곡의 자연을 감상합니다.</p>
+                            </div>
+                            <div class="timeline-item relative">
+                                <div class="absolute -left-[41px] bg-white border-4 border-orange-500 w-5 h-5 rounded-full"></div>
+                                <span class="text-orange-600 font-bold text-sm block mb-1">중식</span>
+                                <h4 class="text-xl font-bold text-slate-800">갈치조림 + 고등어구이</h4>
+                                <p class="text-slate-600 mt-1">제주에 오면 꼭 맛보아야 할 밥도둑 명품 생선 요리입니다.</p>
+                            </div>
+                            <div class="timeline-item relative">
+                                <div class="absolute -left-[41px] bg-white border-4 border-sky-500 w-5 h-5 rounded-full"></div>
+                                <span class="text-sky-600 font-bold text-sm block mb-1">오후 관광</span>
+                                <h4 class="text-xl font-bold text-slate-800">산방산 유람선</h4>
+                                <p class="text-slate-600 mt-1">유람선에 탑승하여 웅장한 산방산과 용머리해안의 절경을 바다에서 조망합니다.</p>
+                            </div>
+                            <div class="timeline-item relative">
+                                <div class="absolute -left-[41px] bg-white border-4 border-teal-500 w-5 h-5 rounded-full"></div>
+                                <span class="text-teal-600 font-bold text-sm block mb-1">오후 관광</span>
+                                <h4 class="text-xl font-bold text-slate-800">화순 곶자왈 생태탐방</h4>
+                                <p class="text-slate-600 mt-1">제주만의 독특한 화산림 생태계를 상쾌하게 탐방합니다.</p>
+                            </div>
+                            <div class="timeline-item relative">
+                                <div class="absolute -left-[41px] bg-white border-4 border-indigo-500 w-5 h-5 rounded-full"></div>
+                                <span class="text-indigo-600 font-bold text-sm block mb-1">오후 관람</span>
+                                <h4 class="text-xl font-bold text-slate-800">아트서커스 공연</h4>
+                                <p class="text-slate-600 mt-1">심장을 쫄깃하게 하는 화려한 오토바이쇼 등 기예 공연을 관람합니다.</p>
+                            </div>
+                            <div class="timeline-item relative">
+                                <div class="absolute -left-[41px] bg-white border-4 border-orange-500 w-5 h-5 rounded-full"></div>
+                                <span class="text-orange-600 font-bold text-sm block mb-1">석식</span>
+                                <h4 class="text-xl font-bold text-slate-800">제주 흑돼지 구이</h4>
+                                <p class="text-slate-600 mt-1">고소한 육즙이 일품인 흑돼지 구이(1인분)로 여행의 흥을 돋웁니다.</p>
+                            </div>
+                            <div class="timeline-item relative">
+                                <div class="absolute -left-[41px] bg-slate-800 border-4 border-slate-800 w-5 h-5 rounded-full"></div>
+                                <span class="text-slate-600 font-bold text-sm block mb-1">숙박</span>
+                                <h4 class="text-xl font-bold text-slate-800">숙소 도착 및 자유시간</h4>
+                                <p class="text-slate-600 mt-1">호텔로 돌아와 휴식을 취합니다.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- DAY 3 -->
+                    <div id="day3" class="schedule-content hidden">
+                        <h3 class="text-2xl font-bold text-slate-800 mb-8 flex items-center border-b pb-4">
+                            <span class="bg-rose-500 text-white text-sm px-3 py-1 rounded-full mr-3 shadow-sm">DAY 3</span>
+                            따뜻한 피로 해소와 아쉬운 안녕 (일요일)
+                        </h3>
+                        <div class="relative pl-8 space-y-8">
+                            <div class="timeline-item relative">
+                                <div class="absolute -left-[41px] bg-white border-4 border-slate-300 w-5 h-5 rounded-full"></div>
+                                <span class="text-slate-500 font-bold text-sm block mb-1">오전</span>
+                                <h4 class="text-xl font-bold text-slate-800">기상 및 조식 (호텔식)</h4>
+                                <p class="text-slate-600 mt-1">마지막 날 아침을 드시고 체크아웃 후 출발합니다.</p>
+                            </div>
+                            <div class="timeline-item relative">
+                                <div class="absolute -left-[41px] bg-white border-4 border-slate-400 w-5 h-5 rounded-full"></div>
+                                <span class="text-slate-500 font-bold text-sm block mb-1">쇼핑</span>
+                                <h4 class="text-xl font-bold text-slate-800">농수산 쇼핑센터</h4>
+                                <p class="text-slate-600 mt-1">자녀들과 손주들에게 줄 제주의 특산품을 구경합니다.</p>
+                            </div>
+                            <div class="timeline-item relative">
+                                <div class="absolute -left-[41px] bg-white border-4 border-sky-400 w-5 h-5 rounded-full"></div>
+                                <span class="text-sky-500 font-bold text-sm block mb-1">오전 관광</span>
+                                <h4 class="text-xl font-bold text-slate-800">이호테우 말등대 & 무지개 해안도로</h4>
+                                <p class="text-slate-600 mt-1">탁 트인 바다를 배경으로 부부동반 멋진 '인생샷'을 남기는 코스입니다.</p>
+                            </div>
+                            <div class="timeline-item relative">
+                                <div class="absolute -left-[41px] bg-white border-4 border-emerald-500 w-5 h-5 rounded-full"></div>
+                                <span class="text-emerald-600 font-bold text-sm block mb-1">힐링 체험 (택 1)</span>
+                                <h4 class="text-xl font-bold text-slate-800">아로마 족욕 <span class="text-slate-400 font-normal text-lg">또는</span> 녹차 족욕</h4>
+                                <p class="text-slate-600 mt-1">따뜻한 물에 발을 담그고 2박 3일간의 여독을 말끔히 씻어냅니다.</p>
+                            </div>
+                            <div class="timeline-item relative">
+                                <div class="absolute -left-[41px] bg-white border-4 border-slate-300 w-5 h-5 rounded-full"></div>
+                                <span class="text-slate-500 font-bold text-sm block mb-1">11:00 시대</span>
+                                <h4 class="text-xl font-bold text-slate-800">제주공항 도착 및 탑승 수속</h4>
+                                <p class="text-slate-600 mt-1 text-sm bg-slate-100 p-2 inline-block rounded text-slate-700">* 3일차 중식은 제공되지 않습니다. 공항 내에서 자유롭게 이용 부탁드립니다.</p>
+                            </div>
+                            <div class="timeline-item relative">
+                                <div class="absolute -left-[41px] bg-white border-4 border-blue-500 w-5 h-5 rounded-full shadow-sm"></div>
+                                <span class="text-blue-600 font-bold text-sm block mb-1">12:15 출발</span>
+                                <h4 class="text-xl font-bold text-slate-800">제주공항 출발 (대한항공)</h4>
+                            </div>
+                            <div class="timeline-item relative">
+                                <div class="absolute -left-[41px] bg-white border-4 border-rose-500 w-5 h-5 rounded-full shadow-md"></div>
+                                <span class="text-rose-600 font-bold text-sm block mb-1">13:25 도착</span>
+                                <h4 class="text-xl font-bold text-slate-800">청주공항 도착 및 해산</h4>
+                                <p class="text-slate-500 mt-3">여덟 분 모두 안녕히 가십시오. 늘 건강하시고 행복하시기를 기원합니다.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Pre-Travel & Meeting Info -->
+        <section id="pretravel" class="py-20 bg-slate-100 border-t border-slate-200">
+            <div class="container mx-auto px-4">
+                <div class="max-w-5xl mx-auto">
+                    <h2 class="text-3xl font-bold text-center mb-10 text-slate-800">출발 전 꼭 확인하세요!</h2>
+
+                    <div class="grid md:grid-cols-2 gap-8">
+                        <!-- Checklist -->
+                        <div class="bg-white p-6 rounded-2xl shadow-md border border-slate-200">
+                            <h3 class="text-xl font-bold mb-5 flex items-center text-slate-800"><i class="fa-solid fa-suitcase-rolling text-green-600 mr-2"></i> 짐 챙기기 체크리스트</h3>
+                            <div class="space-y-3">
+                                <label class="flex items-center space-x-3 p-3 bg-slate-50 rounded-lg hover:bg-slate-100 cursor-pointer border-l-4 border-rose-500 shadow-sm transition">
+                                    <input type="checkbox" class="form-checkbox h-6 w-6 text-green-600 rounded">
+                                    <span class="text-slate-800 font-bold text-lg">신분증 (주민등록증 또는 운전면허증 필수)</span>
+                                </label>
+                                <label class="flex items-center space-x-3 p-3 bg-slate-50 rounded-lg hover:bg-slate-100 cursor-pointer transition">
+                                    <input type="checkbox" class="form-checkbox h-5 w-5 text-green-600 rounded">
+                                    <span class="text-slate-700 font-medium text-[15px]">매일 드시는 처방약 및 혈압/당뇨약</span>
+                                </label>
+                                <label class="flex items-center space-x-3 p-3 bg-slate-50 rounded-lg hover:bg-slate-100 cursor-pointer transition">
+                                    <input type="checkbox" class="form-checkbox h-5 w-5 text-green-600 rounded">
+                                    <span class="text-slate-700 font-medium text-[15px]">발이 편안하고 미끄러지지 않는 운동화</span>
+                                </label>
+                                <label class="flex items-center space-x-3 p-3 bg-slate-50 rounded-lg hover:bg-slate-100 cursor-pointer transition">
+                                    <input type="checkbox" class="form-checkbox h-5 w-5 text-green-600 rounded">
+                                    <span class="text-slate-700 font-medium text-[15px]">변덕스러운 바람에 대비한 가벼운 겉옷(바람막이)</span>
+                                </label>
+                            </div>
+                        </div>
+                        <!-- Contact Info -->
+                         <div class="bg-white p-6 rounded-2xl shadow-md border-2 border-slate-800 flex flex-col justify-center">
+                            <h3 class="text-xl font-bold mb-4 flex items-center text-slate-800 justify-center"><i class="fa-solid fa-phone-volume text-amber-600 mr-2"></i> 전담 문의처</h3>
+                            <div class="text-center pt-2">
+                                <p class="text-sm text-slate-500 mb-1">행사 주관 및 진행</p>
+                                <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgHfgIX70O5k6Anuo0UgALIdaG9jSga9auHu3uyz0uEirylGPAJnjN_qQbvEGMUvPqUQf_g9FMNUHRxlDcUBf4vZ3Mpy4TnA9WxbmzWYK11gt2zuy_Irl4wctNFjcjLyPo0GPXV792o_J7L9guRMuDfeC1gy7USwywjYbECZgzcsHybuGRRAXAnO1eNmP8/s320/logo.png" alt="투어메이커 로고" class="h-8 mx-auto mb-2 opacity-90">
+                                <p class="text-2xl font-black text-slate-800 mb-2 tracking-tight">투어메이커 이재명</p>
+                                <p class="text-slate-600 mt-2">
+                                    <a href="tel:010-9443-7881" class="inline-flex items-center justify-center bg-slate-800 text-white hover:bg-slate-700 px-6 py-3 rounded-full font-bold text-xl shadow-lg transition-transform hover:scale-105">
+                                        <i class="fa-solid fa-phone mr-2"></i> 010-9443-7881
+                                    </a>
+                                </p>
+                                <p class="text-[13px] text-slate-400 mt-4">궁금하신 점은 언제든 전화 주시면 친절히 안내해 드리겠습니다.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- My Note Section -->
+        <section id="mynote" class="py-20 bg-white">
+            <div class="container mx-auto px-4">
+                <div class="max-w-4xl mx-auto">
+                    <h2 class="text-3xl font-bold text-center mb-8 text-slate-800"><i class="fa-solid fa-book-open text-amber-500 mr-2"></i> 부부의 추억 메모장</h2>
+                    <div class="relative shadow-lg rounded-xl overflow-hidden">
+                        <textarea id="travel-memo" class="notepad w-full h-80 p-8 text-lg text-slate-800 resize-none" placeholder="여행 중 기억하고 싶은 일들이나,&#10;서로에게 전하고 싶은 말, 또는 구매할 특산품 목록 등을&#10;자유롭게 적어보세요.&#10;&#10;* 여기에 작성하신 글은 본인의 휴대폰에만 안전하게 자동 저장됩니다."></textarea>
+                        <div id="save-status" class="absolute bottom-4 right-6 text-sm text-slate-500 font-medium bg-white/80 px-2 py-1 rounded">자동 저장 대기중...</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-slate-400 py-12 border-t-4 border-rose-500">
+        <div class="container mx-auto px-4 text-center">
+            <div class="mb-5">
+                <a href="http://tourmaker.kr" target="_blank" class="inline-block">
+                    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgHfgIX70O5k6Anuo0UgALIdaG9jSga9auHu3uyz0uEirylGPAJnjN_qQbvEGMUvPqUQf_g9FMNUHRxlDcUBf4vZ3Mpy4TnA9WxbmzWYK11gt2zuy_Irl4wctNFjcjLyPo0GPXV792o_J7L9guRMuDfeC1gy7USwywjYbECZgzcsHybuGRRAXAnO1eNmP8/s320/logo.png" alt="Tourmaker Logo" class="h-10 w-auto opacity-70 hover:opacity-100 transition-opacity grayscale hover:grayscale-0">
+                </a>
+            </div>
+            <p class="mb-3 font-medium text-slate-300 text-[15px]">두 분이 함께 걷는 편안하고 행복한 길을 투어메이커가 응원합니다.</p>
+            
+            <!-- 투어메이커 홈페이지 바로가기 박스 버튼 -->
+            <a href="http://tourmaker.kr" target="_blank" class="inline-block bg-slate-800 text-slate-300 px-6 py-3 rounded-lg font-medium hover:bg-slate-700 hover:text-white transition-all border border-slate-700 mt-3 mb-8 shadow-md">
+                <i class="fa-solid fa-globe mr-2"></i> 투어메이커 홈페이지 바로가기
+            </a>
+
+            <p class="text-sm text-slate-500 mb-6 font-medium">&copy; 2026 Tourmaker. All Rights Reserved.</p>
+        </div>
+        
+        <!-- System Powered By Message -->
+        <div class="system-powered">
+            [System Powered by TOURMAKER] 본 스마트 가이드북은 **제주테마투어**의 기획과 <a href="http://tourmaker.kr" target="_blank" style="text-decoration: underline; font-weight: bold; color: #6c757d;">투어메이커</a>의 트래블 테크 기술 제휴로 제작되었습니다.
+        </div>
+    </footer>
+
+    <!-- 🖨️ 인쇄 전용 영역 (A4 한 장 표 양식) -->
+    <div id="print-section" style="display: none;">
+        <div style="text-align: center; margin-bottom: 20px;">
+            <h1 style="font-size: 20pt; margin: 0; padding: 0; font-weight: bold; color: #000; letter-spacing: -0.5px;">2026 부부동반 제주 힐링 투어 (2박 3일)</h1>
+            <p style="font-size: 11pt; margin: 8px 0 0 0; color: #333; font-weight: bold;">
+                일정: 2026.05.29(금) ~ 05.31(일) | 왕복: 청주공항
+            </p>
+            <p style="font-size: 10pt; margin: 4px 0 0 0; color: #555;">
+                전담 문의: 투어메이커 이재명 대표 (010-9443-7881)
+            </p>
+        </div>
+        
+        <table class="print-table">
+            <thead>
+                <tr>
+                    <th style="width: 10%;">일자</th>
+                    <th style="width: 12%;">구분</th>
+                    <th style="width: 58%;">상세일정</th>
+                    <th style="width: 20%;">식사</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- 1일차 -->
+                <tr>
+                    <td class="center bold" rowspan="4">1일차<br>5/29(금)</td>
+                    <td class="center">오전</td>
+                    <td>
+                        <ul>
+                            <li><b>청주공항</b> 도착 및 탑승수속</li>
+                            <li><b>청주공항 출발 (티웨이항공 07:55)</b></li>
+                            <li>제주공항 도착 (09:05 시대) 및 전용차량 탑승</li>
+                            <li><b>에코랜드</b> (곶자왈 관광 궤도열차 탑승)</li>
+                        </ul>
+                    </td>
+                    <td class="center" rowspan="4">
+                        <b>중식</b><br>토종닭 샤브샤브<br><br>
+                        <b>석식</b><br>회정식
+                    </td>
+                </tr>
+                <tr>
+                    <td class="center">오후</td>
+                    <td>
+                        <ul>
+                            <li><b>송당동화마을</b> (꽃과 나무가 어우러진 정원)</li>
+                            <li><b>스카이워터쇼</b> (다이빙쇼, 공중곡예 관람)</li>
+                            <li><b>선녀와 나무꾼</b> (60~70년대를 재연해 놓은 추억의 공간)</li>
+                        </ul>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="center">석식</td>
+                    <td>
+                        <ul>
+                            <li>풍성하고 신선한 회정식</li>
+                        </ul>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="center">숙박</td>
+                    <td>
+                        <ul>
+                            <li>아시아 호텔(또는 동급) 체크인 및 휴식 (2인 1실)</li>
+                        </ul>
+                    </td>
+                </tr>
+
+                <!-- 2일차 -->
+                <tr>
+                    <td class="center bold" rowspan="4">2일차<br>5/30(토)</td>
+                    <td class="center">오전</td>
+                    <td>
+                        <ul>
+                            <li><b>카멜리아 힐</b> (동백꽃 테마, 온실 식물원 관람)</li>
+                        </ul>
+                    </td>
+                    <td class="center" rowspan="4">
+                        <b>조식</b><br>호텔식<br><br>
+                        <b>중식</b><br>갈치조림+고등어구이<br><br>
+                        <b>석식</b><br>흑돼지 구이
+                    </td>
+                </tr>
+                <tr>
+                    <td class="center">중간(택1)</td>
+                    <td>
+                        <ul>
+                            <li><b>오설록 녹차밭</b> 또는 <b>엉덩물 계곡</b> (택 1)</li>
+                        </ul>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="center">오후</td>
+                    <td>
+                        <ul>
+                            <li><b>산방산 유람선</b> 탑승 (해안 절경 감상)</li>
+                            <li><b>화순 곶자왈</b> 생태탐방</li>
+                            <li><b>아트서커스 공연</b> (오토바이쇼 등 기예 관람)</li>
+                        </ul>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="center">숙박</td>
+                    <td>
+                        <ul>
+                            <li>제주 흑돼지 구이 석식 후 호텔 휴식</li>
+                        </ul>
+                    </td>
+                </tr>
+
+                <!-- 3일차 -->
+                <tr>
+                    <td class="center bold" rowspan="4">3일차<br>5/31(일)</td>
+                    <td class="center">오전</td>
+                    <td>
+                        <ul>
+                            <li><b>농수산 쇼핑센타</b> 방문</li>
+                            <li><b>이호테우 말등대 & 무지개 해안도로</b> (인생샷 명소)</li>
+                        </ul>
+                    </td>
+                    <td class="center" rowspan="4">
+                        <b>조식</b><br>호텔식<br><br>
+                        <b>중식</b><br>없음 (공항 내 개별)
+                    </td>
+                </tr>
+                <tr>
+                    <td class="center">체험(택1)</td>
+                    <td>
+                        <ul>
+                            <li><b>아로마 족욕</b> 또는 <b>녹차 족욕</b> (택 1) - 피로 해소</li>
+                        </ul>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="center">출발</td>
+                    <td>
+                        <ul>
+                            <li>11:00 시대: 제주공항 도착 및 탑승수속</li>
+                            <li><b>12:15 시대: 제주공항 출발 (대한항공)</b></li>
+                        </ul>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="center">도착</td>
+                    <td>
+                        <ul>
+                            <li><b>13:25 시대: 청주공항 도착 및 안녕히 가십시오.</b></li>
+                        </ul>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+        <div style="margin-top: 15px; display: flex; justify-content: space-between; align-items: flex-end;">
+            <div style="font-size: 10pt; color: #555;">
+                ※ 본 일정표는 현지 사정(기상, 항공, 교통 등)에 따라 다소 변경될 수 있습니다.
+            </div>
+            <div>
+                <img src="https://blogger.googleusercontent.com/img/a/AVvXsEitI-Z-hD82keOJ1AqHw-VTZjpw2U-O5UjtV9h3zblyG0wjsVfBWe9X9o0Q_Spctrt7krkd9qXO0xKTmGJLw4gyMZrRqpshKMFttnyx6OcC8-IGz3XLUZpGQOnRqVdol8jz5HuoDLqsEifnVRhcjUJHm13Sz8JrX9aPswMNUwZPvGtJEnQjhc2PiXlo-B8" alt="투어메이커 로고" style="height: 25px;">
+            </div>
+        </div>
+    </div>
+    <!-- 🖨️ 인쇄 전용 영역 끝 -->
+
+    <!-- JavaScript Logic -->
+    <script>
+        // Tab Switching Logic
+        function showTab(tabId, btn) {
+            // Hide all contents
+            document.querySelectorAll('.schedule-content').forEach(content => {
+                content.classList.add('hidden');
+            });
+            // Show selected content
+            document.getElementById(tabId).classList.remove('hidden');
+            
+            // Reset all buttons
+            document.querySelectorAll('.tab-btn').forEach(b => {
+                b.classList.remove('active');
+                b.classList.add('text-slate-500');
+            });
+            // Activate clicked button
+            btn.classList.add('active');
+            btn.classList.remove('text-slate-500');
+        }
+
+        // Video Play Logic (YouTube 큐레이션)
+        function playVideo(element, videoId) {
+            const iframe = document.createElement('iframe');
+            iframe.src = `https://www.youtube.com/embed/${videoId}?autoplay=1`;
+            iframe.title = "YouTube Video";
+            iframe.className = "w-full h-full";
+            iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture";
+            iframe.allowFullscreen = true;
+            
+            element.innerHTML = '';
+            element.appendChild(iframe);
+            element.classList.remove('cursor-pointer', 'group');
+        }
+
+        document.addEventListener('DOMContentLoaded', function () {
+            // D-Day Counter (출발일: 2026-05-29 기준)
+            const dDayBadge = document.getElementById('d-day-badge');
+            const targetDate = new Date('2026-05-29T00:00:00').getTime();
+            const now = new Date().getTime();
+            const distance = targetDate - now;
+            const days = Math.ceil(distance / (1000 * 60 * 60 * 24));
+            
+            if (days > 0) {
+                dDayBadge.innerText = `설레는 출발 D-${days}`;
+            } else if (days <= 0 && days >= -2) {
+                dDayBadge.innerText = `행복한 여행 중`;
+                dDayBadge.classList.replace('bg-rose-500', 'bg-emerald-500');
+            } else {
+                dDayBadge.innerText = `여행 완료`;
+                dDayBadge.classList.replace('bg-rose-500', 'bg-slate-500');
+            }
+
+            // Auto-save Memo (LocalStorage Key: 부부동반 전용으로 변경)
+            const memoArea = document.getElementById('travel-memo');
+            const saveStatus = document.getElementById('save-status');
+            
+            const savedMemo = localStorage.getItem('jeju_memo_couples_2026');
+            if (savedMemo) {
+                memoArea.value = savedMemo;
+            }
+
+            memoArea.addEventListener('input', function() {
+                localStorage.setItem('jeju_memo_couples_2026', this.value);
+                saveStatus.innerText = "저장됨 " + new Date().toLocaleTimeString();
+                saveStatus.classList.add('text-emerald-600');
+                setTimeout(() => saveStatus.classList.remove('text-emerald-600'), 1000);
+            });
+
+            // Scroll Spy (메뉴 하이라이트)
+            const sections = document.querySelectorAll('section');
+            const navLinks = document.querySelectorAll('.nav-link');
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        navLinks.forEach(link => {
+                            link.classList.remove('active', 'text-rose-600', 'border-rose-600');
+                            if (link.getAttribute('href').substring(1) === entry.target.id) {
+                                link.classList.add('active', 'text-rose-600', 'border-rose-600');
+                            }
+                        });
+                    }
+                });
+            }, { threshold: 0.15 });
+            
+            sections.forEach(section => observer.observe(section));
+        });
+    </script>
+</body>
+</html>
